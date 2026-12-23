@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Впишите сюда адрес своего сервера, например https://adlix.example.com
+         Если оставить пустым, приложение спросит адрес при первом запуске. -->
+    <string name="server_url"></string>
+</resources>
